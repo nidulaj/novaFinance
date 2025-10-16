@@ -1,0 +1,83 @@
+@charset "UTF-8";
+ body {
+    font-family: 'Arial', sans-serif;
+    background: url('../images/nova-finance---logo-include--online-banking-system (5).png') no-repeat center center fixed;
+    background-size: cover;
+    color: #e8d9b5;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    }
+    
+    .full-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+    .container {
+        width: 90%;
+        max-width: 600px;
+        animation: fadeIn 0.8s ease-out;
+        margin-top :50px;
+    	margin-bottom: 50px;
+    }
+
+    .profile-card {
+        background: rgba(58, 46, 40, 0.7); /* dark brown blur background */
+        border-radius: 12px;
+        padding: 30px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        border: 1px solid #b89f7e;
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+    }
+
+    h2 {
+        color: #d4af37;
+        text-align: center;
+        margin-bottom: 25px;
+        text-shadow: 1px 1px 2px #000;
+    }
+
+    table {
+        width: 100%;
+        color: #e8d9b5;
+    }
+
+    label {
+        font-weight: bold;
+        color: #d4af37;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    input[type="tel"] {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #b89f7e;
+        border-radius: 6px;
+        background: rgba(255, 255, 255, 0.1);
+        color: #fff;
+        margin-bottom: 15px;
+    }
+
+    input[type="submit"] {
+        background-color: #b89f7e;
+        color: #2a201c;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 6px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        width: 100%;
+    }
+
+    input[type="submit"]:hover {
+        background-color: #d4af37;
+    }

@@ -1,0 +1,346 @@
+@charset "UTF-8";
+/* Header styles - Premium Banking Theme */
+.bank-header {
+    background: linear-gradient(135deg, #0f0a05 0%, #1a120b 50%, #0f0a05 100%);
+    color: white;
+    padding: 0.8rem 2rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 3px solid;
+    border-image: linear-gradient(90deg, #1a120b, #d4af37 50%, #1a120b) 1;
+}
+a {
+    text-decoration: none;
+}
+
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: transform 0.3s ease-out;
+}
+
+.logo-container:hover {
+    transform: scale(1.03) translateX(3px);
+}
+
+.bank-logo {
+    height: 42px;
+    width: auto;
+    filter: drop-shadow(0 0 8px rgba(212, 175, 55, 0.9));
+}
+
+.bank-name {
+    font-size: 1.6rem;
+    font-weight: 700;
+    background: linear-gradient(to right, #d4af37, #f9e076, #d4af37);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0 0 12px rgba(212, 175, 55, 0.6);
+    letter-spacing: 1.2px;
+    font-family: 'Georgia', serif;
+    position: relative;
+}
+
+.bank-name::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #d4af37, transparent);
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 1.8rem;
+}
+
+.nav-item a {
+    color: #e0d5b8;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0.6rem 0.8rem;
+    border-radius: 4px;
+    position: relative;
+    font-family: 'Arial', sans-serif;
+}
+
+.nav-item a:hover {
+    color: #ffd700;
+    background-color: rgba(212, 175, 55, 0.2);
+}
+
+.nav-item a::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.nav-item a:hover::before {
+    border-color: #d4af37;
+    box-shadow: inset 0 0 8px rgba(212, 175, 55, 0.4);
+}
+
+.nav-item a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 2px;
+    background: #d4af37;
+    transition: width 0.3s, left 0.3s;
+}
+
+.nav-item a:hover::after {
+    width: 80%;
+    left: 10%;
+}
+
+.user-menu {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.user-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #d4af37 0%, #f9e076 50%, #d4af37 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-weight: bold;
+    color: #1a120b;
+    transition: all 0.3s ease-out;
+    box-shadow: 0 0 12px rgba(212, 175, 55, 0.8),
+                inset 0 0 4px rgba(255, 255, 255, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.user-avatar::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+        to bottom right,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.1) 50%,
+        rgba(255, 255, 255, 0) 100%
+    );
+    transform: rotate(30deg);
+    transition: all 0.7s;
+}
+
+.user-avatar:hover {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 0 18px rgba(212, 175, 55, 1),
+                inset 0 0 6px rgba(255, 255, 255, 0.5);
+}
+
+.user-avatar:hover::before {
+    left: 100%;
+    top: 100%;
+}
+
+.user-name {
+    margin-left: 8px;
+    font-weight: 500;
+    color: #e0d5b8;
+    transition: all 0.3s;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+.user-name:hover {
+    color: #ffd700;
+    text-shadow: 0 0 8px rgba(212, 175, 55, 0.7);
+}
+
+.logout-btn {
+    margin-left: 12px;
+    padding: 6px 14px;
+    background: linear-gradient(to bottom, #d4af37, #b38f2a);
+    color: #1a120b;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3),
+                inset 0 1px 1px rgba(255, 255, 255, 0.2);
+    transition: all 0.3s;
+}
+
+.logout-btn:hover {
+    background: linear-gradient(to bottom, #e5bc3b, #c79d2d);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4),
+                inset 0 1px 1px rgba(255, 255, 255, 0.3);
+    transform: translateY(-1px);
+}
+
+/* Header-specific login button */
+.bank-header .login-btn {
+    padding: 8px 20px;
+    font-size: 0.9rem;
+    margin-left: 15px;
+    background: linear-gradient(135deg, #d4af37 0%, #f9e076 50%, #d4af37 100%);
+    color: #1a120b;
+    text-decoration: none;
+    font-weight: 700;
+    border: 1px solid #3E2723;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3),
+                inset 0 1px 2px rgba(255, 255, 255, 0.4);
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    position: relative;
+    overflow: hidden;
+}
+
+.bank-header .login-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.2),
+        transparent
+    );
+    transition: all 0.7s;
+}
+
+.bank-header .login-btn:hover {
+    background: linear-gradient(135deg, #f9e076 0%, #d4af37 50%, #f9e076 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4),
+                inset 0 1px 2px rgba(255, 255, 255, 0.5);
+    border-color: #1a120b;
+}
+
+.bank-header .login-btn:hover::before {
+    left: 100%;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .bank-header {
+        padding: 0.8rem 1.2rem;
+        background: linear-gradient(135deg, #0a0602, #1a120b);
+    }
+    
+    .nav-menu {
+        display: none;
+    }
+    
+    .mobile-menu-btn {
+        display: block;
+        background: rgba(212, 175, 55, 0.2);
+        border-radius: 4px;
+        padding: 5px 10px;
+    }
+    
+    .bank-name {
+        font-size: 1.3rem;
+    }
+    
+    .user-menu {
+        gap: 0.8rem;
+    }
+}
+
+/* Gold pulse animation for notifications */
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.7); }
+    70% { box-shadow: 0 0 0 12px rgba(212, 175, 55, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+}
+
+.notification-badge {
+    animation: pulse 2s infinite;
+}
+
+/* Bounce animation on load */
+.animated-avatar {
+    animation: bounceIn 0.6s ease-out;
+}
+
+/* Enhanced bounce keyframes */
+@keyframes bounceIn {
+    0% {
+        transform: scale(0.3) rotate(-30deg);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(1.1) rotate(5deg);
+        opacity: 1;
+    }
+    70% {
+        transform: scale(0.95) rotate(-2deg);
+    }
+    100% {
+        transform: scale(1) rotate(0deg);
+    }
+}
+
+/* Additional metallic effect */
+.metallic-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.1) 0%,
+        rgba(255, 255, 255, 0) 20%,
+        rgba(255, 255, 255, 0) 80%,
+        rgba(255, 255, 255, 0.1) 100%
+    );
+    pointer-events: none;
+}

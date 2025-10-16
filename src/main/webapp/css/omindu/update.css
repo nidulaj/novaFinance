@@ -1,0 +1,222 @@
+/* LUXURY LOAN FORM - ENHANCED COLOR PALETTE */
+:root {
+  --gold: #D4AF37;
+  --gold-light: rgba(212, 175, 55, 0.3);
+  --brown: #5C3A21;
+  --brown-dark: #2E1D10;
+  --black: #000000;
+  --black-matte: #1A1A1A;
+  --ivory: #FFFFF0;
+  --blood-red: #8B0000;
+}
+
+body {
+  font-family: 'Cormorant Garamond', serif;
+  background: 
+    radial-gradient(ellipse at top, var(--brown-dark) 0%, var(--black) 100%),
+    url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect fill="%235C3A21" width="50" height="50" x="0" y="0"/><rect fill="%235C3A21" width="50" height="50" x="50" y="50"/></svg>');
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  color: var(--ivory);
+  letter-spacing: 0.5px;
+}
+
+form {
+  width: 820px;
+  background: var(--black-matte);
+  padding: 3rem;
+  border-radius: 12px;
+  box-shadow: 
+    0 0 0 2px var(--gold),
+    0 0 40px rgba(139, 0, 0, 0.3);
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--brown);
+}
+
+form::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(
+    to right,
+    var(--blood-red),
+    var(--gold),
+    var(--blood-red)
+  );
+}
+
+.form-section {
+  margin-bottom: 2.5rem;
+  padding: 2rem;
+  background: 
+    linear-gradient(
+      to right,
+      rgba(92, 58, 33, 0.1) 0%,
+      rgba(0, 0, 0, 0.3) 50%,
+      rgba(92, 58, 33, 0.1) 100%
+    );
+  border-left: 3px solid var(--blood-red);
+  position: relative;
+}
+
+.form-section:hover {
+  background: 
+    linear-gradient(
+      to right,
+      rgba(139, 0, 0, 0.1) 0%,
+      rgba(0, 0, 0, 0.4) 50%,
+      rgba(139, 0, 0, 0.1) 100%
+    );
+}
+
+h2 {
+  color: var(--gold);
+  margin: 0 0 2rem 0;
+  font-size: 1.6rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+}
+
+h2::before {
+  content: "◆";
+  color: var(--blood-red);
+  margin-right: 12px;
+  font-size: 1.2rem;
+}
+
+.form-group {
+  margin-bottom: 1.8rem;
+  position: relative;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.8rem;
+  color: var(--ivory);
+  font-size: 0.95rem;
+  letter-spacing: 0.8px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+select {
+  width: 100%;
+  padding: 1rem 1.2rem;
+  background: var(--brown-dark);
+  border: 1px solid var(--brown);
+  color: var(--ivory);
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--gold);
+  background: var(--black);
+  box-shadow: 
+    inset 0 2px 4px rgba(0, 0, 0, 0.5),
+    0 0 10px var(--gold-light);
+}
+
+.id input {
+  background: var(--black);
+  border: 1px solid var(--blood-red);
+  color: var(--gold);
+  font-weight: 600;
+  text-shadow: 0 0 5px var(--gold-light);
+}
+
+select {
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23D4AF37'%3e%3cpath d='M7 10l5 5 5-5z'/%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+}
+
+.form-footer {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.submit-btn {
+  background: linear-gradient(
+    to right,
+    var(--blood-red),
+    var(--brown),
+    var(--blood-red)
+  );
+  color: var(--ivory);
+  padding: 1.2rem 4rem;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(139, 0, 0, 0.4);
+  border: 1px solid var(--gold);
+}
+
+.submit-btn:hover {
+  background: linear-gradient(
+    to right,
+    var(--brown),
+    var(--blood-red),
+    var(--brown)
+  );
+  color: var(--gold);
+  box-shadow: 0 4px 30px rgba(212, 175, 55, 0.5);
+  transform: translateY(-2px);
+}
+
+.submit-btn:active {
+  transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  form {
+    width: 90%;
+    padding: 2rem;
+  }
+  
+  .form-section {
+    padding: 1.5rem;
+  }
+}
+
+/* Animated background pattern */
+@keyframes subtlePulse {
+  0% { opacity: 0.3; }
+  50% { opacity: 0.5; }
+  100% { opacity: 0.3; }
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('../../images/form.jpg') no-repeat center center fixed;
+  background-size: cover;
+  z-index: -1;
+  animation: subtlePulse 8s infinite ease-in-out;
+}

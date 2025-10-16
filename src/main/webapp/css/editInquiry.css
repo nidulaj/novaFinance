@@ -1,0 +1,89 @@
+@charset "UTF-8";
+ body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212; /* Dark black background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #e0e0e0;
+            background-image: url("images/photo-1711214571331-2837c944009f.avif");
+               background-size: cover;
+        }
+        h2 {
+            text-align: center;
+            color: #D4AF37; /* Gold color */
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        form {
+            background: #1E1E1E; /* Darker black for form */
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 500px;
+            width: 100%;
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.2); /* Gold shadow */
+            border: 1px solid #3A3A3A;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #D4AF37; /* Gold color */
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #3A3A3A;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 14px;
+            background-color: #2D2D2D; /* Dark input background */
+            color: #e0e0e0;
+            transition: all 0.3s ease;
+        }
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            border-color: #D4AF37; /* Gold focus */
+            box-shadow: 0 0 5px rgba(212, 175, 55, 0.5);
+        }
+        input[type="submit"] {
+            background-color: #D4AF37; /* Gold button */
+            color: #121212; /* Dark text */
+            border: none;
+            border-radius: 5px;
+            padding: 12px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+        input[type="submit"]:hover {
+            background-color: #B7950B; /* Darker gold on hover */
+            transform: translateY(-2px);
+        }
+        table {
+            width: 100%;
+            margin-bottom: 20px;
+            border-collapse: collapse;
+        }
+        td {
+            padding: 8px 0;
+        }
+        select {
+            appearance: none;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            background-repeat: no-repeat;
+            background-position: right 10px center;
+            background-size: 15px;
+        }
+        ::placeholder {
+            color: #7A7A7A;
+        }

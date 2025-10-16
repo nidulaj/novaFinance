@@ -1,0 +1,163 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #1e1e1e; /* dark background */
+    color: #f0f0f0;
+}
+
+/* Container */
+.admin-container {
+    display: flex;
+    height: 100vh;
+}
+
+/* Side Navigation */
+.side-nav {
+    width: 220px;
+    background-color: #3b2c2c; /* dark brown */
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.5);
+}
+
+.side-nav .logo {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: gold;
+}
+
+.side-nav .gold-text {
+    color: gold;
+}
+
+.side-nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+.side-nav ul li {
+    margin-bottom: 15px;
+}
+
+.side-nav ul li a {
+    color: #f0f0f0;
+    text-decoration: none;
+    padding: 10px;
+    display: block;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.side-nav ul li a:hover,
+.side-nav ul li.active a {
+    background-color: gold;
+    color: black;
+}
+
+/* Main Content */
+.main-content {
+    flex-grow: 1;
+    padding: 30px;
+    background-color: #121212;
+    overflow-y: auto;
+}
+
+/* Header */
+main header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+main header h1 {
+    margin: 0;
+    color: gold;
+}
+
+.search-box input {
+    padding: 8px;
+    border: 1px solid #555;
+    border-radius: 5px;
+    background-color: #2c2c2c;
+    color: #f0f0f0;
+}
+
+.search-box button {
+    padding: 8px 12px;
+    margin-left: 5px;
+    background-color: gold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: black;
+    font-weight: bold;
+}
+
+.search-box button:hover {
+    background-color: #d4af37; /* darker gold */
+}
+
+/* Table Styles */
+.applications-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.applications-table th,
+.applications-table td {
+    padding: 12px;
+    border: 1px solid #444;
+    text-align: center;
+}
+
+.applications-table th {
+    background-color: #3b2c2c; /* dark brown */
+    color: gold;
+}
+
+.applications-table tr:nth-child(even) {
+    background-color: #1e1e1e;
+}
+
+.applications-table tr:nth-child(odd) {
+    background-color: #2c2c2c;
+}
+
+.applications-table tr:hover {
+    background-color: #444;
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.action-buttons button {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.action-buttons button[type="submit"][name="updateButton"] {
+    background-color: gold;
+    color: black;
+}
+
+.action-buttons button[type="submit"][name="updateButton"]:hover {
+    background-color: #d4af37;
+}
+
+.action-buttons button[type="submit"][name="deleteButton"] {
+    background-color: #8b0000;
+    color: white;
+}
+
+.action-buttons button[type="submit"][name="deleteButton"]:hover {
+    background-color: #a52a2a;
+}

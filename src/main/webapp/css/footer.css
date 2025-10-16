@@ -1,0 +1,236 @@
+@charset "UTF-8";
+/* Footer Styles */
+.nova-footer {
+    background: linear-gradient(135deg, #1a120b, #3c2a21);
+    color: #e5e5cb;
+    padding: 40px 0 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-top: 3px solid #d4af37;
+    box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-logo {
+    flex: 1;
+    min-width: 250px;
+    margin-bottom: 30px;
+    padding-right: 20px;
+}
+
+.footer-logo img {
+    max-width: 200px;
+    height: auto;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+.footer-logo img:hover {
+    transform: scale(1.05);
+}
+
+.footer-slogan {
+    font-style: italic;
+    margin-bottom: 20px;
+    color: #d4af37;
+    font-weight: 300;
+    font-size: 1.1rem;
+}
+
+/* New Social Icons */
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #3c2a21;
+    color: #e5e5cb;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.social-link:hover {
+    transform: translateY(-5px) scale(1.1);
+    color: #1a120b;
+}
+
+.facebook:hover {
+    background-color: #3b5998;
+}
+
+.twitter:hover {
+    background-color: #1da1f2;
+}
+
+.linkedin:hover {
+    background-color: #0077b5;
+}
+
+.instagram:hover {
+    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, 
+        #fd5949 45%, #d6249f 60%, #285AEB 90%);
+}
+
+/* Footer Sections */
+.footer-links, .footer-legal, .footer-contact {
+    flex: 1;
+    min-width: 200px;
+    margin-bottom: 30px;
+    padding: 0 15px;
+}
+
+.footer-links h3, .footer-legal h3, .footer-contact h3 {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 10px;
+    color: #d4af37;
+    font-weight: 600;
+}
+
+.footer-links h3:after, .footer-legal h3:after, .footer-contact h3:after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 3px;
+    background: #d4af37;
+    border-radius: 3px;
+}
+
+.footer-links ul, .footer-legal ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li, .footer-legal li {
+    margin-bottom: 12px;
+}
+
+.footer-links a, .footer-legal a {
+    color: #e5e5cb;
+    text-decoration: none;
+    transition: all 0.3s;
+    display: inline-block;
+    padding: 3px 0;
+    position: relative;
+}
+
+.footer-links a:before, .footer-legal a:before {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 1px;
+    bottom: 0;
+    left: 0;
+    background-color: #d4af37;
+    transition: width 0.3s ease;
+}
+
+.footer-links a:hover:before, .footer-legal a:hover:before {
+    width: 100%;
+}
+
+.footer-contact p {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    color: #e5e5cb;
+    line-height: 1.6;
+}
+
+.footer-contact i {
+    margin-right: 10px;
+    color: #d4af37;
+    width: 20px;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+.footer-bottom {
+    background-color: #1a120b;
+    padding: 20px 0;
+    border-top: 1px solid #3c2a21;
+}
+
+.footer-bottom .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-bottom p {
+    margin: 0;
+    color: #d4af37;
+    font-size: 0.9rem;
+}
+
+.payment-methods {
+    display: flex;
+    gap: 15px;
+}
+
+.payment-methods i {
+    font-size: 1.8rem;
+    color: #e5e5cb;
+    transition: all 0.3s;
+}
+
+.payment-methods i:hover {
+    color: #d4af37;
+    transform: translateY(-3px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+    }
+
+    .footer-logo, .footer-links, .footer-legal, .footer-contact {
+        padding: 0;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+
+    .footer-links h3:after, .footer-legal h3:after, .footer-contact h3:after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    .footer-bottom .container {
+        flex-direction: column;
+        gap: 15px;
+        
+        
+    }
+
+    .payment-methods {
+        justify-content: center;
+    }
+}
